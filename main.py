@@ -8,6 +8,7 @@ the first read — every player knows that bug, the one that strikes
 only when you are already late — and the line reads like a real patch
 note, not an explanation of one. Keeping it to one line keeps the
 dryness: no setup, no punchline label, just the changelog.
+"""
 
 import os
 
